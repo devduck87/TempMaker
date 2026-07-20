@@ -1,0 +1,10 @@
+execution_date = "2026-07-20"
+worker = "山田"
+target = "ログイン機能"
+
+description = """
+正常系および異常系の動作確認を実施した。
+"""
+
+result = "すべて期待結果どおりとなった。"
+note = "特になし"

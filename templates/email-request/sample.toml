@@ -1,0 +1,8 @@
+recipient = "田中"
+sender = "山田"
+body = """
+先日ご依頼いただいた資料を送付いたします。
+内容についてご確認をお願いいたします。
+"""
+deadline = "2026-07-25"
+sender_contact = "yamada@example.com"
